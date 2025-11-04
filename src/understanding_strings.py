@@ -38,6 +38,7 @@ print()
 
 """
 
+"""
 # OTROS MÉTODOS
 print("Para mayúsculas", name.upper())
 print("Para minúsculas", name.lower())
@@ -47,5 +48,31 @@ first_name = "angel"
 last_name = "mercado"
 full_name = first_name + " " + last_name
 print(full_name)
+full_name = first_name.rstrip() + last_name
+
+full_name = f"{first_name.title()} {last_name}"
+print(full_name)
 
 print("Hola, " + full_name.title() + "!")
+"""
+
+"""
+    Ejercicio:
+    Imprime el nombre de un personaje famoso y una cita famosa que haya dicho.
+
+    Ejemplo:
+
+        "Charly Mercury una vez dijo 'el 103 es mi grupo favorito'"
+"""
+famous_firstname = "Frank"
+famous_secondname = "Ocean "
+famous_fullname = famous_firstname + famous_secondname
+comment = "una vez dijo: We met for a reason, either you´re a blessing or a lesson"
+famous_fullname = f"{famous_firstname} {famous_secondname}"
+print(famous_fullname + comment)
+
+"""
+famous_person = "charly mercurio"
+separate = "una vez dijo: "
+quote = "el 103 es mi grupo favorito"
+"""
