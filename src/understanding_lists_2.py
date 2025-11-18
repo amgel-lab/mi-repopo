@@ -28,3 +28,11 @@ players_2 = list(players)
 
 # Otra
 players_3 = players.copy()
+
+print("-----------------------------------------")
+
+cars = ["bwm", "toyota", "volkswagen", "porsche"]
+print(cars)
+cars[0]="bmw"
+cars[3]="porsche"
+print(cars)
